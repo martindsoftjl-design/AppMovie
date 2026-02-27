@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_purple">#7E57C2</color>
+
+    <!-- color pantalla detail -->
+    <color name="detail_background">#F5F5F5</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#757575</color>
+    <color name="primary_purple2">#7E57C2</color>
+
+    <color name="colorDelete">#E53935</color>
+
+    <color name="starColor">#FFA000</color>
+    <color name="dateColor">#757575</color>
+
+    <color name="primaryColor">#E53935</color>
+    <color name="cardBackground">#FFFFFF</color>
+</resources>

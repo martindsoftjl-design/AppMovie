@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">MovieApp</string>
+    <string name="home_title">MovieApp</string>
+    <string name="home_subtitle">Explora las mejores películas</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="favorites_label">❤️ Favoritos: %1$d</string>
+
+    <!-- pantalla login -->
+    <string name="app_name_display">MovieApp</string>
+    <string name="login_title">Bienvenido</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="btn_register">Registrarse</string>
+
+
+
+        <string name="app_name_display2">MovieScope</string>
+        <string name="register_title">Crear cuenta</string>
+
+        <string name="hint_email2">Correo</string>
+        <string name="hint_password2">Contraseña</string>
+
+        <string name="btn_register2">Registrarse</string>
+
+    <string name="favorites">Favoritos</string>
+    <string name="logout2">Cerrar sesión</string>
+
+
+    <!--string pantalla detail -->
+    <string name="add_favorites">Agregar a favoritos</string>
+    <string name="movie_description">Descripción</string>
+
+    <!--string pantalla favorites -->
+    <string name="delete_favorite">Eliminar</string>
+
+    <string name="favorites_title">Mis Favoritos</string>
+    <string name="favorites_empty">No tienes películas favoritas</string>
+
+    <string name="default_user">Usuario</string>
+    <string name="favorites_count">Favoritos: %1$d</string>
+
+    <!--string bottom_menu -->
+    <string name="menu_home">Películas</string>
+    <string name="menu_favorites">Favoritos</string>
+    <string name="menu_profile">Perfil</string>
+
+</resources>
+
