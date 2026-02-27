@@ -1,15 +1,79 @@
+# --- Android Studio / IntelliJ ---
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+.idea/
+# (Si quieres mantener ciertos archivos de configuración compartidos, puedes permitir .idea/codeStyles o .idea/inspectionProfiles. Por defecto, ignoramos todo .idea)
+
+# --- Sistema Operativo ---
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+Thumbs.db
+
+# --- Gradle ---
+.gradle/
+**/build/
+build/
+# Cache de Gradle Wrapper descargado
+.gradle/caches/
+.gradle/wrapper/
+
+# --- NDK / Builds nativos ---
+.externalNativeBuild/
+.cxx/
+
+# --- Archivos locales / sensibles ---
 local.properties
+# Claves/keystore (¡NO subir nunca!)
+*.keystore
+*.jks
+*.keystore.properties
+
+# --- Capturas y outputs locales ---
+captures/
+
+# --- Logs y reports temporales ---
+*.log
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+# Reportes de test locales
+*/outputs/*
+
+# --- Proguard / R8 (outputs locales) ---
+*.mapping
+*.hprof
+
+# --- Navegación (a veces IDE los regenera) ---
+# Si tu proyecto los regenera, los ignoramos; si los versionas, quita estas líneas.
+# .idea/navEditor.xml
+
+# --- Configs específicas de IDE que no aportan al repo ---
+# (Android Studio las re-genera)
+# Comentadas por si prefieres ignorarlas de forma explícita:
+# .idea/caches
+# .idea/libraries
+# .idea/modules.xml
+# .idea/workspace.xml
+# .idea/assetWizardSettings.xml
+
+# --- Kotlin / KMP (si aplicara, no hace daño) ---
+# Kotlin compile caches (si existieran)
+.kotlinc/
+
+# --- Google Services (si usas Firebase) ---
+# Subir google-services.json SÓLO si es estrictamente necesario y no contiene secretos sensibles.
+# Recomendado: NO subirlo y gestionarlo por entorno/CI
+# app/google-services.json
+
+# --- Fastlane (si lo usas) ---
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# --- Otros binarios temporales ---
+*.apk
+*.aab
+*.ap_
+
+# --- VSCode (si alguien usa) ---
+.vscode/
